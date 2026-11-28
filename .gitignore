@@ -4,3 +4,6 @@ plans/
 dev_tests/
 *.log
 *.bak
+
+# Short-term agent memory (local task folders)
+.agents/local/
