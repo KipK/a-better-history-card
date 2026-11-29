@@ -133,6 +133,11 @@ ouvrir un petit éditeur avec :
 - **Unité** — enregistrée comme `unit`, affichée dans la légende/le tooltip et utilisée par le graphique pour choisir les échelles compatibles.
 - **Groupe** — enregistré comme `group` ; les attributs avec le même groupe partagent le même graphique.
 
+La chip d'une entité numérique ajoutée avec le sélecteur de cibles ouvre un éditeur similaire avec
+**Décimales**, **Unité** (préremplie avec l'unité que Home Assistant indique pour l'entité ; vider le
+champ y revient) et **Groupe**. Les entités déclarées dans la configuration de la carte se modifient
+en YAML.
+
 Les groupes purement numériques (`1`, `2`, etc.) sont des alias spéciaux basés sur l'ordre des
 graphiques : `1` rattache la série au premier graphique numérique existant, `2` au deuxième, etc.
 C'est utile pour rattacher un attribut ajouté à un graphique déjà plus bas dans la carte sans

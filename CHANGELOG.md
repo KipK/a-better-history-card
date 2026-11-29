@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.5.0
+
+- The tooltip no longer covers the hovered point: with a mouse it sits beside the cursor and the dashed axis line, and switches sides near the edge of the chart.
+- On touch screens the tooltip shows only colored dots and values, pinned to the side of the graph that clears the finger.
+- Tooltip values include the series unit.
+- Right-click or long-press the chip of an entity added with the target picker to edit its unit and graph group; the unit is pre-filled with the one Home Assistant reports.
+- Update ha-better-history to 0.6.2.
+
 ## 0.4.1
 
 - Show selected targets as compact chips again with Home Assistant 2026.9 and later, which replaced them with a list. Right-click or long-press an entity chip to select its attributes.

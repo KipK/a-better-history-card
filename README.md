@@ -131,6 +131,10 @@ Right-click an attribute chip, or long-press it on touch screens, to open a smal
 - **Unit** — saved as the series `unit`, shown in the legend/tooltip, and used by the graph when choosing compatible scales.
 - **Group** — saved as `group`; attributes with the same group share the same graph.
 
+The chip of a numeric entity added with the target picker opens a similar editor with **Decimals**,
+**Unit** (pre-filled with the unit Home Assistant reports for the entity; clearing the field returns
+to it) and **Group**. Entities declared in the card configuration are edited in YAML.
+
 Purely numeric groups (`1`, `2`, etc.) are special graph-order aliases: `1` joins the first
 existing numeric graph, `2` joins the second, and so on. This is useful when you want a newly added
 attribute to join a graph that is already lower in the chart without renaming every series in that
