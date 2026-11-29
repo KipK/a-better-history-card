@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.5.1
+
+- Fix the first graph being hidden behind the date and entity picker header when many graphs are displayed.
+- Update ha-better-history to 0.6.3.
+
 ## 0.5.0
 
 - The tooltip no longer covers the hovered point: with a mouse it sits beside the cursor and the dashed axis line, and switches sides near the edge of the chart.
