@@ -50,7 +50,7 @@ YAML --setConfig--> normalizeConfig() --> this._config
 - `src/editors/base-card-editor.ts::BaseCardEditor`: tab bar plus one `ha-form` per tab; subclasses give `_tabs()` and `_schema(tab)`. The Tools tab exists only when `show_tools_button` is set; the button editor adds a `button` tab and hides `title_color`.
 - Label of any form field: translation key `editor.field.<schema name>`.
 - Dedicated controls outside `ha-form`: entities tab (`abh-series-list-editor`), date range (`ha-date-range-picker`, absolute `start_date`/`end_date` stored as ISO strings), hours (local draft string `_hoursDraft`), color pickers (`COLOR_FIELD_NAMES`), line width.
-- `src/editors/series-list-editor.ts::SeriesListEditor`: library picker `abh-series-picker` (with `.browserHistory=${false}`) adds series through `sourceToSeriesConfig`; panels are draggable and collapsed. `src/editors/series-item-editor.ts::SeriesItemEditor`: one `ha-form` per series; manual scale fields come from the schema built in Lit, not from `ha-form` conditions; `decimals` is dropped unless an integer 0 to 20.
+- `src/editors/series-list-editor.ts::SeriesListEditor`: library picker `abh-series-picker` (with `.browserHistory=${false}`) adds series through `sourceToSeriesConfig`; panels are draggable and collapsed. `src/editors/series-item-editor.ts::SeriesItemEditor`: one `ha-form` per series; manual scale fields come from the schema built in Lit, not from `ha-form` conditions; `decimals` is dropped unless an integer 0 to 20, and `multiplier` unless finite and non-zero (`src/data/multiplier.ts::validMultiplier`, also applied by the mapping and the export projection).
 - Both editors emit `config-changed` (bubbles, composed) with the full config.
 
 ## Where do I change X

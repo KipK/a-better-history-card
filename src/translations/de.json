@@ -57,6 +57,7 @@
   "editor.field.title_font_family": "Titel-Schriftfamilie",
   "editor.field.title_font_size": "Titel-Schriftgröße",
   "editor.field.decimals": "Dezimalstellen (leer = automatisch)",
+  "editor.field.multiplier": "Multiplikator (leer = keiner)",
   "editor.field.unit": "Einheit",
   "editor.option.absolute_date_range": "Absolut (Datumsbereich)",
   "editor.option.auto": "Automatisch",

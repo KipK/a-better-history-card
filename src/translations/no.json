@@ -57,6 +57,7 @@
   "editor.field.title_font_family": "Tittel skrifttypefamilie",
   "editor.field.title_font_size": "Tittel skriftstørrelse",
   "editor.field.decimals": "Desimaler (tomt = automatisk)",
+  "editor.field.multiplier": "Multiplikator (tom = ingen)",
   "editor.field.unit": "Enhet",
   "editor.option.absolute_date_range": "Absolutt (datoperiode)",
   "editor.option.auto": "Auto",

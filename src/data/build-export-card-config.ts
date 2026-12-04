@@ -1,6 +1,7 @@
 import type { BetterHistoryRuntimeConfigSnapshot, SeriesConfig } from "@kipk/ha-better-history";
 import { BUTTON_CARD_TYPE, CARD_TYPE } from "../const.js";
 import type { ABetterHistoryCardConfig, CardSeriesConfig } from "../types/config.js";
+import { validMultiplier } from "./multiplier.js";
 import { normalizeConfig } from "./normalize-config.js";
 
 export type ExportCardType = "inline" | "button";
@@ -68,6 +69,8 @@ const BUTTON_FIELDS = [
 ] as const;
 
 function mapSeries(series: SeriesConfig & { decimals?: number }): CardSeriesConfig {
+  const multiplier = validMultiplier(series.multiplier);
+
   return {
     entity: series.entity,
     ...(series.attribute !== undefined && {
@@ -78,6 +81,7 @@ function mapSeries(series: SeriesConfig & { decimals?: number }): CardSeriesConf
     ...(series.color !== undefined && { color: series.color }),
     ...(series.unit !== undefined && { unit: series.unit }),
     ...(series.decimals !== undefined && { decimals: series.decimals }),
+    ...(multiplier !== undefined && { multiplier }),
     ...((series.group ?? series.scaleGroup) !== undefined && { group: series.group ?? series.scaleGroup }),
     ...(series.scaleMode !== undefined && { scale_mode: series.scaleMode }),
     ...(series.scaleMin !== undefined && { scale_min: series.scaleMin }),

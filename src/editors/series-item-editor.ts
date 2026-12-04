@@ -1,4 +1,5 @@
 import { LitElement, css, html, type TemplateResult } from "lit";
+import { validMultiplier } from "../data/multiplier.js";
 import type { CardSeriesConfig } from "../types/config.js";
 import type { HaFormChangedEvent, HaFormSchema, HomeAssistant } from "../types/ha.js";
 import { ensureTranslations, languageFromHass, localize } from "../localize/localize.js";
@@ -76,6 +77,7 @@ export class SeriesItemEditor extends LitElement {
       { name: "label", selector: { text: {} } },
       { name: "unit", selector: { text: {} } },
       { name: "decimals", selector: { number: { min: 0, max: 20, step: 1, mode: "box" } } },
+      { name: "multiplier", selector: { number: { step: "any", mode: "box" } } },
       { name: "group", selector: { text: {} } },
       {
         name: "scale_mode",
@@ -121,6 +123,8 @@ export class SeriesItemEditor extends LitElement {
     if (typeof value.decimals !== "number" || !Number.isInteger(value.decimals) || value.decimals < 0 || value.decimals > 20) {
       delete value.decimals;
     }
+    // Zero cannot scale a series and an emptied field yields a non-number: both mean "no multiplier".
+    if (validMultiplier(value.multiplier) === undefined) delete value.multiplier;
 
     this._emitItem(this._withDefaultUnit(value));
   }

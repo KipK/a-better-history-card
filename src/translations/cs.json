@@ -57,6 +57,7 @@
   "editor.field.title_font_family": "Rodina písma titulku",
   "editor.field.title_font_size": "Velikost písma titulku",
   "editor.field.decimals": "Desetinná místa (prázdné = automaticky)",
+  "editor.field.multiplier": "Násobitel (prázdné = žádný)",
   "editor.field.unit": "Jednotka",
   "editor.option.absolute_date_range": "Absolutní (rozsah dat)",
   "editor.option.auto": "Automaticky",

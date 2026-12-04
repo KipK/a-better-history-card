@@ -1,5 +1,6 @@
 import type { BetterHistoryConfig, SeriesConfig } from "@kipk/ha-better-history";
 import type { ABetterHistoryCardConfig, CardSeriesConfig } from "../types/config.js";
+import { validMultiplier } from "./multiplier.js";
 
 type BetterHistoryConfigWithScaleSplit = BetterHistoryConfig & {
   autoScaleSplit?: boolean;
@@ -72,6 +73,7 @@ function normalizeSeriesColor(value: string | undefined): string | undefined {
 function mapSeries(s: CardSeriesConfig): SeriesConfig {
   const group = s.group ?? s.scale_group;
   const color = normalizeSeriesColor(s.color);
+  const multiplier = validMultiplier(s.multiplier);
 
   return {
     entity: s.entity,
@@ -81,6 +83,7 @@ function mapSeries(s: CardSeriesConfig): SeriesConfig {
     ...(color !== undefined && { color }),
     ...(s.unit !== undefined && { unit: s.unit }),
     ...(s.decimals !== undefined && { decimals: s.decimals }),
+    ...(multiplier !== undefined && { multiplier }),
     ...(group !== undefined && { scaleGroup: group }),
     ...(s.scale_mode !== undefined && { scaleMode: s.scale_mode }),
     ...(s.scale_min !== undefined && { scaleMin: s.scale_min }),

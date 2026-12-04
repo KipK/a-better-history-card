@@ -57,6 +57,7 @@
   "editor.field.title_font_family": "Otsikon kirjasinperhe",
   "editor.field.title_font_size": "Otsikon kirjasinkoko",
   "editor.field.decimals": "Desimaalit (tyhjä = automaattinen)",
+  "editor.field.multiplier": "Kerroin (tyhjä = ei kerrointa)",
   "editor.field.unit": "Yksikkö",
   "editor.option.absolute_date_range": "Absoluuttinen (päivämääräväli)",
   "editor.option.auto": "Automaattinen",

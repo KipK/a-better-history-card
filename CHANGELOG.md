@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.6.0
+
+- Series option `multiplier`, in the series editor and in YAML: a factor applied to every numeric value of the series, for example `60` to show a value published per minute as per hour. Set `unit` to match.
+- Update ha-better-history to 0.7.0.
+
 ## 0.5.1
 
 - Fix the first graph being hidden behind the date and entity picker header when many graphs are displayed.

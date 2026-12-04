@@ -7,6 +7,8 @@ export interface CardSeriesConfig {
   color?: string;
   unit?: string;
   decimals?: number;
+  /** Factor applied to every numeric value of the series; finite and non-zero, otherwise ignored. */
+  multiplier?: number;
   group?: string;
   /** @deprecated Use `group` instead. */
   scale_group?: string;
