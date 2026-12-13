@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.6.1
+
+- A recorded state without a value (a `null` or missing attribute, an `unavailable` or `unknown` state) ends the previous value: the series shows a gap until the next value, in every line mode, in text and boolean rows and in the tooltip, instead of drawing the previous value through it.
+- Update ha-better-history to 0.8.0.
+
 ## 0.6.0
 
 - Series option `multiplier`, in the series editor and in YAML: a factor applied to every numeric value of the series, for example `60` to show a value published per minute as per hour. Set `unit` to match.
