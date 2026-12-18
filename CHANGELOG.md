@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.6.2
+
+- The attribute picker lists attributes whose current value is empty (`null` or an empty text), so they can be added to the chart.
+- An attribute whose value is an empty text stays with the text series instead of moving to a separate numeric graph.
+- Update ha-better-history to 0.8.1.
+
 ## 0.6.1
 
 - A recorded state without a value (a `null` or missing attribute, an `unavailable` or `unknown` state) ends the previous value: the series shows a gap until the next value, in every line mode, in text and boolean rows and in the tooltip, instead of drawing the previous value through it.
